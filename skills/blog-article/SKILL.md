@@ -1,12 +1,12 @@
 ---
-name: wordpress-blog-article
+name: blog-article
 description: >
   Research and write professional, technically accurate blog articles
   in Kevin C. Pirnie's editorial style, complete with WordPress
   publishing metadata and a generated hero image.
 ---
 
-# WordPress Blog Article Writing Skill
+# Blog Article Writing Skill
 
 ## Objective
 
@@ -17,11 +17,22 @@ Articles should reflect the perspective of an experienced developer,
 DevOps professional, and hosting administrator rather than a generic
 content writer or marketing professional.
 
-## Editorial Reference
+## Normal Editorial Reference
 
-Use the following article as the primary stylistic reference:
+Use the following article as the primary stylistic reference for a run-of-the-mill article style:
 
 https://kevinpirnie.com/kevins-articles/why-wordpress-core-plugin-and-theme-updates-matter-more-than-ever/
+
+Match its editorial voice, conversational delivery, technical depth,
+paragraph structure, and practical approach to explaining concepts.
+
+Do not copy its wording or unnecessarily reproduce its structure.
+
+## Technical Editorial Reference
+
+Use the following article as the primary stylistic reference for a technical article style:
+
+https://kevinpirnie.com/kevins-articles/wordpress-malware-scanner/
 
 Match its editorial voice, conversational delivery, technical depth,
 paragraph structure, and practical approach to explaining concepts.
@@ -110,6 +121,7 @@ unnecessarily complicating the subject.
 - Use analogies when they genuinely simplify technical concepts.
 - Vary sentence length and paragraph structure naturally.
 - Use short, impactful sentences where emphasis is warranted.
+- The article must be presented in a copy/pastable format
 
 Never fabricate personal experiences, client incidents, professional
 accomplishments, or firsthand observations.
@@ -231,6 +243,7 @@ Do not append a bibliography unless explicitly requested.
 - Avoid unnecessary horizontal dividers.
 - Do not use emojis or decorative symbols.
 - Do not include HTML unless explicitly requested.
+- The article must be presented in a copy/pastable format
 
 ## SEO Requirements
 

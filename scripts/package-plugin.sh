@@ -39,7 +39,7 @@ cat > "$STAGING/plugin.json" <<'EOF'
 {
     "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
     "name": "kevs-dotagents",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "Kevin Pirnie's AI development skills for PHP, Python, Go, WordPress, security, maintenance, and project workflows."
 }
 EOF
