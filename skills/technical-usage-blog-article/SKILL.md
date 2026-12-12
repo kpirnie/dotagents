@@ -1,12 +1,12 @@
 ---
-name: wordpress-blog-article
+name: technical-usage-blog-article
 description: >
   Research and produce comprehensive, technically accurate,
   SEO-friendly WordPress blog articles with publishing metadata,
   practical documentation, and a custom-generated hero image.
 ---
 
-# WordPress Blog Article
+# Technical Usage Blog Article
 
 ## Purpose
 
@@ -28,6 +28,17 @@ Before writing the article:
 - Never invent features, configuration options, or capabilities.
 - Clearly distinguish verified functionality from recommendations.
 - Do not rely exclusively on repository descriptions or README files.
+
+## Editorial Reference
+
+Use the following article as the primary stylistic reference:
+
+https://kevinpirnie.com/kevins-articles/wordpress-malware-scanner/
+
+Match its editorial voice, conversational delivery, technical depth,
+paragraph structure, and practical approach to explaining concepts.
+
+Do not copy its wording or unnecessarily reproduce its structure.
 
 ## Article Title
 
@@ -79,7 +90,7 @@ Examples:
 
 ## Tags
 
-Provide six to eight relevant WordPress tags.
+Provide four to six relevant WordPress tags.
 
 Requirements:
 
@@ -101,7 +112,6 @@ Provide the following:
 
 - SEO title.
 - SEO meta description.
-- Primary focus keyphrase.
 - Recommended URL slug.
 
 Requirements:
@@ -169,7 +179,6 @@ Adapt the following structure to the subject:
 15. Known limitations
 16. Recommended practices
 17. Conclusion
-18. Project resources and official documentation
 
 Do not force irrelevant sections into an article.
 
@@ -221,10 +230,11 @@ Generate one original hero image specifically for the article.
 
 - Professional technical illustration.
 - Modern, polished, and visually sophisticated.
-- Dark navy and charcoal backgrounds by default.
+- Dark navy and charcoal backgrounds prefered but not required.
 - Use colors appropriate to the article's subject.
 - Avoid generic stock photography.
 - Avoid unnecessary visual clutter.
+- Absolutely no text in the image
 
 ### Image Content
 
@@ -234,13 +244,15 @@ Generate one original hero image specifically for the article.
 - Do not include unrelated technologies or imagery.
 - Do not include article titles, headlines, or captions.
 - Do not include watermarks.
-- Avoid unnecessary readable text.
+- Avoid text.
 
 Generate the actual image rather than simply providing an image
 generation prompt.
 
 Alternative text should describe the image accurately without
 keyword stuffing.
+
+Do not asume the image generation tool is not available.
 
 ## Delivery Order
 

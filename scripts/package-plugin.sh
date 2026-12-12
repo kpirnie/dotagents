@@ -11,7 +11,7 @@ REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
 # setup our output
 DIST="$REPO/dist"
-OUTPUT="$DIST/dotagents-plugin.zip"
+OUTPUT="$DIST/kevs-dotagents-plugin.zip"
 
 # make sure our dependencies exist
 command -v zip >/dev/null 2>&1 || {
@@ -38,8 +38,8 @@ mkdir -p "$STAGING/skills" "$DIST"
 cat > "$STAGING/plugin.json" <<'EOF'
 {
     "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-    "name": "dotagents",
-    "version": "1.0.0",
+    "name": "kevs-dotagents",
+    "version": "1.1.0",
     "description": "Kevin Pirnie's AI development skills for PHP, Python, Go, WordPress, security, maintenance, and project workflows."
 }
 EOF
